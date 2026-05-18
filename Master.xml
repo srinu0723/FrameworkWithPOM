@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!-- parallel-->
+<!--  <suite name="Suite" thread-count="5" parallel="classes" > -->
+
+
+<suite name="FinalSuite" thread-count="5">
+
+	<!-- Listeners for to gereate reports-->
+
+	<listeners>
+		<listener class-name="com.adactinhotelapp.listnears.TestNGListners" />
+	</listeners>
+
+
+	<test name="All Test Cases">
+
+
+		<!-- Used to run test by sanity/regression/master/etc...-->
+		<!--	<groups>
+			<run>
+				<include name="sanity" />
+				<include name="regression" />
+				<include name="master" />
+				<exclude name="" />
+
+			</run>
+		</groups>   -->
+		
+		<classes>
+			<class
+				name="com.adactinhotelapp.testcases.TC101_ToVerifyValidLoginDetails" />
+			<class
+				name="com.adactinhotelapp.testcases.TC102_toVerifyCheckIn_CheckOut_Dates" />
+
+			<class
+				name="com.adactinhotelapp.testcases.TC103_ToVerifyErrorMSGInDateField" />
+			<class
+				name="com.adactinhotelapp.testcases.TC104_VerifyingTheSearchHotelDetails" />
+			<class
+				name="com.adactinhotelapp.testcases.TC105_ToVerifyChkIn_Out_DateProper_SearchHotel" />
+			<class
+				name="com.adactinhotelapp.testcases.TC106_ToVerifyNumOfRooms_SearchHotel" />
+			<class
+				name="com.adactinhotelapp.testcases.TC107_ToVerifyRoomType_SearchHotel" />
+			<class
+				name="com.adactinhotelapp.testcases.TC108_VerifyTheTotalPricesOfTheRooms" />
+			<class
+				name="com.adactinhotelapp.testcases.TC109_LogOutFromTheBookHotelPage" />
+			<class
+				name="com.adactinhotelapp.testcases.TC110_VerifyTheTotalPricesOfTheRoomsWithGST" />
+			<class
+				name="com.adactinhotelapp.testcases.TC111_ValidatingFields_BookHotelPage" />
+			<class
+				name="com.adactinhotelapp.testcases.TC112_ValidatingFinalBillPrice_BookHotel" />
+			<class
+				name="com.adactinhotelapp.testcases.TC113_VerifyingDates_BookingConfirm" />
+			<class
+				name="com.adactinhotelapp.testcases.TC114_VerifyingOrderNumber_BookingConfirm" />
+			<class
+				name="com.adactinhotelapp.testcases.TC115_VerifyingIfItineraryDetailsEditable_SelectHotel" />
+			<class
+				name="com.adactinhotelapp.testcases.TC116_VerifyingIfItineraryDetailsReflectingCorrect_SelectHotel" />
+			<class
+				name="com.adactinhotelapp.testcases.TC117_VerifyingIfSearchIdShowingValidDeatils_SelectHotel" />
+			<class
+				name="com.adactinhotelapp.testcases.TC118_VerifyingIfSearchIdShowingValidDeatils_SelectHotel" />
+			<class
+				name="com.adactinhotelapp.testcases.TC119_VerifyingIfOrderIdDeleted_SelectHotel" />
+			<class
+				name="com.adactinhotelapp.testcases.TC120_VerifyAllPagesTitles" />
+		</classes>
+	</test>
+</suite>
